@@ -1,0 +1,77 @@
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+.title {
+      background: linear-gradient(135deg, #ff6a88, #ff4b2b);
+      color: white;
+      padding: 100px 0;
+    }
+
+.phone-img {
+  max-width: 50px;
+}
+
+.pricing {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.card-header-dark {
+  background-color: #212529;
+  color: white;
+}
+
+.footer {
+  background: linear-gradient(90deg, #ff6a88, #ff4b2b);
+  color: black;
+  padding: 50px 0;
+}
+
+.footer a {
+  text-decoration: none;
+  color: black;
+  display: block;
+  margin: 5px 0;
+}
+.rounded-circle {
+  object-fit: cover;
+  border: 3px solid #eee;
+}
+.logo {
+  height: 30px;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  opacity: 1;
+}
